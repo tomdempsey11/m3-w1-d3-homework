@@ -1,0 +1,24 @@
+{
+  "name": "wk1-day3-homework-novue",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Week 1 Day 3 homework: convert FoodBlog HTML to Pug with includes/components",
+  "main": "app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"No tests\" && exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "pug": "^3.0.3"
+  },
+  "devDependencies": {
+    "nodeman": "^1.1.2",
+    "nodemon": "^3.1.0"
+  }
+}

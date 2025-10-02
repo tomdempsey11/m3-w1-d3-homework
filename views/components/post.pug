@@ -1,0 +1,9 @@
+//- Reusable blog comment component with a block for the paragraph text
+mixin post(author, date)
+  .post
+    span.author= author
+    |  — 
+    span.date= date
+    span.reply REPLY
+    p
+      block
